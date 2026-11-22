@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MSc Thesis · Laser-based C-UAS | Emanuel Camacho</title>
-<meta name="description" content="MSc thesis: laser-based interception of unmanned aerial systems. GA-tuned Integral Sliding Mode Control on a 2-axis gimbal, with the Portuguese Air Force and ISR.">
+<title>MSc Thesis · Low-Power Laser Neutralization of UAV Optical Sensors | Emanuel Camacho</title>
+<meta name="description" content="MSc thesis, graded 19/20. Low-power laser neutralization of UAV optical sensors with a genetic-algorithm-optimized integral sliding mode controller on a vision-guided gimbal.">
 <meta name="google" content="notranslate">
 <meta name="theme-color" content="#101215">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -52,7 +52,8 @@
     <div class="page-hero-grid">
       <div>
         <span class="eyebrow laser" data-reveal>MSc thesis · Defence-funded research</span>
-        <h1 data-reveal style="--d:.05s">Laser-based interception of unmanned aerial systems</h1>
+        <h1 data-reveal style="--d:.05s">Low-power laser neutralization of UAV optical sensors</h1>
+        <p class="mono" data-reveal style="--d:.08s; margin: -6px 0 16px">Genetic-algorithm-optimized integral sliding mode control of a vision-guided gimbal</p>
         <p class="lead" data-reveal style="--d:.1s">A lower-power alternative to laser air defence, neutralising the optical sensors of a UAV with a precisely aimed laser. This shifts the main technical challenge to tracking and pointing precision.</p>
         <div class="hero-actions" data-reveal style="--d:.15s">
           <a href="#documents" class="btn btn-primary"><i class="fas fa-file-lines"></i> Documents</a>
@@ -64,7 +65,7 @@
         <div><dt>Partners</dt><dd>Portuguese Air Force · ISR Lisboa</dd></div>
         <div><dt>Supervisors</dt><dd>Prof. Daniel Silvestre<br>Prof. Alexandre Bernardino</dd></div>
         <div><dt>Period</dt><dd>Sep 2025 – Nov 2026</dd></div>
-        <div><dt>Status</dt><dd><span class="pill active">Delivered · defence pending</span></dd></div>
+        <div><dt>Status</dt><dd><span class="pill done">Defended · graded 19/20</span></dd></div>
       </dl>
     </div>
   </div>
@@ -79,23 +80,23 @@
     <div class="metrics metrics-4">
       <div class="card metric" data-reveal>
         <span class="mono">Time on target · 10 mm-radius sensor</span>
-        <span class="value">16.8<small>%</small></span>
-        <span class="label">3.36 s of the 20 s run with the beam on a sensor of 10 mm radius</span>
+        <span class="value">11.6<small>%</small></span>
+        <span class="label">2.31 s of the 20 s run with the beam on a sensor of 10 mm radius</span>
       </div>
       <div class="card metric" data-reveal style="--d:.05s">
         <span class="mono">Cumulative fluence</span>
-        <span class="value">6.37<small>J/cm²</small></span>
-        <span class="label">Above the modelled damage threshold of about 2 J/cm²</span>
+        <span class="value">3.96<small>J/cm²</small></span>
+        <span class="label">Above the damage-threshold fluence of the model</span>
       </div>
       <div class="card metric" data-reveal style="--d:.1s">
         <span class="mono">Time to sensor damage</span>
-        <span class="value">≈ 8.5<small>s</small></span>
-        <span class="label">From the start of the run, at about 1 m range</span>
+        <span class="value">8.7<small>s</small></span>
+        <span class="label">After the beam first reaches the sensor, at about 1 m range</span>
       </div>
       <div class="card metric" data-reveal style="--d:.15s">
         <span class="mono">Median tracking error</span>
         <span class="value">&lt; 1<small>°</small></span>
-        <span class="label">0.93° yaw · 0.64° pitch (IMU-measured vs desired)</span>
+        <span class="label">0.91° yaw · 0.93° pitch (IMU-measured vs desired)</span>
       </div>
     </div>
   <p class="mono" style="margin-top: 14px" data-reveal><a href="#results" class="link-arrow" style="font-size:.85rem">How these were measured <i class="fas fa-arrow-down"></i></a></p>
@@ -286,7 +287,7 @@
       <div class="phase"><span class="mono">Feb – Jul 2026</span><div><h3>Control system in Simulink</h3><p>Dynamics in MATLAB, ISMC design, genetic-algorithm tuning.</p></div><span class="pill done">Done</span></div>
       <div class="phase"><span class="mono">Summer 2026</span><div><h3>Simulation campaign &amp; prototype</h3><p>Trajectories and laser parameters, hardware build, recorded and live tests.</p></div><span class="pill done">Done</span></div>
       <div class="phase"><span class="mono">Aug – Oct 2026</span><div><h3>Thesis written and delivered</h3><p>Implementation chapters, conclusions, final reviews and submission.</p></div><span class="pill done">Delivered</span></div>
-      <div class="phase"><span class="mono">Nov 2026</span><div><h3>Defence</h3><p>Public defence at Instituto Superior Técnico.</p></div><span class="pill active">Pending</span></div>
+      <div class="phase"><span class="mono">Nov 2026</span><div><h3>Defence</h3><p>Public defence at Instituto Superior Técnico, thesis graded 19/20.</p></div><span class="pill done">Graduated</span></div>
     </div>
   </div>
 </section>
@@ -306,21 +307,23 @@
         <details data-pdf="files/PIC2.pdf" data-title="Thesis introductory report"><summary><i class="fas fa-chevron-right"></i> Preview here</summary></details>
       </div>
 
-      <!-- These enable themselves once the PDF exists at the data-doc path -->
       <div class="card doc" data-reveal>
         <div class="doc-icon"><i class="fas fa-book"></i></div>
-        <div><h3>Full MSc thesis</h3><p>Delivered. Available here after the defence.</p></div>
-        <div class="doc-actions"><a class="btn btn-sm" data-doc="thesis/MSc_Thesis_Emanuel_Camacho.pdf" aria-disabled="true" target="_blank" rel="noopener"><span data-ready-text="Download">After defence</span></a></div>
+        <div><h3>Full MSc thesis</h3><p>Complete dissertation, November 2026 · 117 pages · graded 19/20.</p></div>
+        <div class="doc-actions"><a class="btn btn-sm" href="thesis/MSc_Thesis_Emanuel_Camacho.pdf" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Open</a></div>
+        <details data-pdf="thesis/MSc_Thesis_Emanuel_Camacho.pdf" data-title="MSc thesis"><summary><i class="fas fa-chevron-right"></i> Preview here</summary></details>
       </div>
       <div class="card doc" data-reveal>
         <div class="doc-icon"><i class="fas fa-file-lines"></i></div>
-        <div><h3>Extended abstract</h3><p>Paper-format summary of methods and results. Delivered, available here after the defence.</p></div>
-        <div class="doc-actions"><a class="btn btn-sm" data-doc="thesis/Extended_Abstract.pdf" aria-disabled="true" target="_blank" rel="noopener"><span data-ready-text="Download">After defence</span></a></div>
+        <div><h3>Extended abstract</h3><p>Ten-page paper-format summary of methods and results.</p></div>
+        <div class="doc-actions"><a class="btn btn-sm" href="thesis/Extended_Abstract.pdf" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Open</a></div>
+        <details data-pdf="thesis/Extended_Abstract.pdf" data-title="Extended abstract"><summary><i class="fas fa-chevron-right"></i> Preview here</summary></details>
       </div>
       <div class="card doc" data-reveal>
         <div class="doc-icon"><i class="fas fa-person-chalkboard"></i></div>
-        <div><h3>Defence slides</h3><p>Presentation from the public defence.</p></div>
-        <div class="doc-actions"><a class="btn btn-sm" data-doc="thesis/Defence_Slides.pdf" aria-disabled="true" target="_blank" rel="noopener"><span data-ready-text="Download">After defence</span></a></div>
+        <div><h3>Defence slides</h3><p>Presentation from the public defence, with the question slides.</p></div>
+        <div class="doc-actions"><a class="btn btn-sm" href="thesis/Defence_Slides.pdf" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Open</a></div>
+        <details data-pdf="thesis/Defence_Slides.pdf" data-title="Defence slides"><summary><i class="fas fa-chevron-right"></i> Preview here</summary></details>
       </div>
     </div>
   </div>
