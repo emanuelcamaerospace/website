@@ -3,10 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BLUE Micro-Turbojet | Emanuel Camacho</title>
-<meta name="description" content="Compressor design for the AeroTéc BLUE micro-turbojet: centrifugal impeller and diffuser, MATLAB–NX CAD automation and STAR-CCM+ CFD.">
+<title>Botafogo Micro-Turbojet | Emanuel Camacho</title>
+<meta name="description" content="Centrifugal compressor design for Botafogo, the AeroTéc BLUE micro-turbojet: 90,000 rpm impeller, pressure ratio 3.5, MATLAB mean-line tooling, MATLAB–NX parametric CAD and STAR-CCM+ CFD.">
 <meta name="google" content="notranslate">
 <meta name="theme-color" content="#101215">
+<meta property="og:title" content="Botafogo Micro-Turbojet | Emanuel Camacho">
+<meta property="og:description" content="Centrifugal compressor design for a student-built jet engine at Instituto Superior Técnico.">
+<meta property="og:image" content="images/opt/blue-engine.webp">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,10 +26,12 @@
     <a class="brand" href="index.html"><span class="brand-mark">EC</span><span>Emanuel Camacho</span></a>
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
     <nav class="nav-links" id="nav-links">
+      <a href="#overview">Overview</a>
       <a href="#work">My work</a>
-      <a href="#model">3D model</a>
-      <a href="#test">Engine test</a>
-      <a href="#docs">Documents</a>
+      <a href="#engine">The engine</a>
+      <a href="#compressor">Compressor</a>
+      <a href="#bench">Test bench</a>
+      <a href="#documents">Documents</a>
       <a href="index.html#contact" class="btn btn-sm"><i class="fas fa-envelope"></i> Contact</a>
     </nav>
   </div>
@@ -34,67 +39,189 @@
 
 <main>
 
+<!-- ================= HERO ================= -->
 <section class="page-hero heat">
   <div class="wrap">
     <a href="index.html#experience" class="back"><i class="fas fa-arrow-left"></i> Back to portfolio</a>
     <div class="page-hero-grid">
       <div>
-        <span class="eyebrow" data-reveal>AeroTéc · Student engine project</span>
-        <h1 data-reveal style="--d:.05s">BLUE micro-turbojet compressor design</h1>
-        <p class="lead" data-reveal style="--d:.1s">Designing the centrifugal impeller and diffuser for a student-built turbojet, and the automation that lets the team regenerate the whole compressor geometry in about 30 seconds.</p>
-        <div class="tags" data-reveal style="--d:.15s"><span class="tag">Turbomachinery</span><span class="tag">Siemens NX</span><span class="tag">SolidWorks</span><span class="tag">MATLAB</span><span class="tag">STAR-CCM+</span></div>
+        <span class="eyebrow" data-reveal>AeroTéc · BLUE turbojet project</span>
+        <h1 data-reveal style="--d:.05s">Botafogo micro-turbojet</h1>
+        <p class="mono" data-reveal style="--d:.08s; margin: -6px 0 16px">Centrifugal compressor design for a jet engine built by students at Instituto Superior Técnico</p>
+        <p class="lead" data-reveal style="--d:.1s">Botafogo is a single-spool micro-turbojet for a small jet UAV, designed and manufactured by a student team that carries out the whole engineering cycle. I design its centrifugal compressor stage and built the tooling that generates the geometry.</p>
+        <div class="hero-actions" data-reveal style="--d:.15s">
+          <a href="#documents" class="btn btn-primary"><i class="fas fa-file-lines"></i> Documents</a>
+          <a href="#compressor" class="btn">See the compressor <i class="fas fa-arrow-down"></i></a>
+        </div>
       </div>
       <dl class="meta-table" data-reveal style="--d:.12s">
         <div style="display:flex;justify-content:center;padding:22px"><img src="images/opt/blue-logo.webp" width="360" height="409" alt="BLUE turbojet project logo" style="height:96px;width:auto"></div>
+        <div><dt>Organisation</dt><dd>AeroTéc, Instituto Superior Técnico</dd></div>
         <div><dt>Role</dt><dd>Design Team Member, Compressor Section</dd></div>
-        <div><dt>Team</dt><dd>15 engineers · AeroTéc, IST</dd></div>
+        <div><dt>Team</dt><dd>15 engineers</dd></div>
         <div><dt>Period</dt><dd>Jan 2026 – Present</dd></div>
-        <div><dt>Location</dt><dd>Lisbon, Portugal</dd></div>
+        <div><dt>Status</dt><dd><span class="pill active">Parts in manufacture</span></dd></div>
       </dl>
     </div>
   </div>
 </section>
 
-<section id="work" class="section">
+<!-- ================= KEY FIGURES ================= -->
+<section id="key-figures" class="wrap" style="padding-bottom: clamp(40px, 6vw, 64px)">
+  <div class="key-results-head" data-reveal>
+    <span class="eyebrow">Key figures</span>
+    <span class="mono">Configuration Botafogo v4.7-F4 · compressor figures are my design targets</span>
+  </div>
+  <div class="metrics metrics-4">
+    <div class="card metric" data-reveal>
+      <span class="mono">Impeller speed</span>
+      <span class="value">90,000<small>rpm</small></span>
+      <span class="label">Design speed of the centrifugal impeller</span>
+    </div>
+    <div class="card metric" data-reveal style="--d:.05s">
+      <span class="mono">Compressor stage</span>
+      <span class="value">3.5<small>pressure ratio</small></span>
+      <span class="label">Target for the impeller and diffuser stage</span>
+    </div>
+    <div class="card metric" data-reveal style="--d:.1s">
+      <span class="mono">Engine design point</span>
+      <span class="value">≈ 160<small>N</small></span>
+      <span class="label">Design thrust of the complete engine</span>
+    </div>
+    <div class="card metric" data-reveal style="--d:.15s">
+      <span class="mono">Design iteration</span>
+      <span class="value">≈ 30<small>s</small></span>
+      <span class="label">One click from MATLAB to finished NX geometry</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURED IMAGE ================= -->
+<section class="wrap" style="padding-bottom: clamp(56px, 8vw, 96px)">
+  <figure class="figure" data-reveal>
+    <a class="figure-media ratio-16x9" href="images/opt/blue-uav.webp" data-lightbox="blue" data-caption="Jet UAV concept powered by Botafogo, on its launch rail. Render of the team CAD model.">
+      <img src="images/opt/blue-uav.webp" width="1600" height="900" alt="Jet UAV concept powered by Botafogo, on its launch rail" loading="lazy" decoding="async">
+    </a>
+    <figcaption><b>What the engine is for</b><span>Jet UAV concept powered by Botafogo, on its launch rail. Render of the team CAD model.</span></figcaption>
+  </figure>
+</section>
+
+<!-- ================= OVERVIEW ================= -->
+<section id="overview" class="section">
   <div class="wrap">
     <div class="section-head" data-reveal>
-      <span class="eyebrow">My contribution</span>
-      <h2>What I built</h2>
+      <span class="eyebrow">Overview</span>
+      <h2>A jet engine built by students</h2>
     </div>
-    <div class="highlights">
-      <div class="card highlight" data-reveal>
-        <span class="num">01 · AERO DESIGN</span>
-        <h3>Impeller &amp; diffuser</h3>
-        <p>Aerodynamic design and optimisation of the centrifugal compressor stage, balancing efficiency with manufacturing constraints and structural integrity.</p>
+    <div class="about">
+      <div class="prose" data-reveal>
+        <p>BLUE is the jet-engine team of AeroTéc, the aerospace student association of Instituto Superior Técnico. The students carry out the whole engineering cycle, from the design and the CAD model to the manufacturing drawings, the assembly and the testing.</p>
+        <p>Botafogo is the current engine of the team, a single-spool micro-turbojet sized for a small jet UAV. Every part has a 3D model and a manufacturing drawing, and the first parts and the test bench are now being manufactured.</p>
+        <p>I joined the compressor section in January 2026. A micro-turbojet lives or dies by its compressor, since the pressure ratio it delivers sets the thrust the engine can produce, and at this scale the impeller runs fast enough that aerodynamics, manufacturing and stress all have to be settled at once.</p>
       </div>
-      <div class="card highlight" data-reveal style="--d:.06s">
-        <span class="num">02 · ANALYSIS</span>
-        <h3>MATLAB mean-line toolchain</h3>
-        <p>Thermodynamic and mean-line scripts that compute 3D blade geometry, flow paths, stage pressure ratio and performance parameters.</p>
-      </div>
-      <div class="card highlight" data-reveal>
-        <span class="num">03 · AUTOMATION</span>
-        <h3>Parametric CAD pipeline</h3>
-        <p>MATLAB drives Siemens NX directly, reducing each design iteration to a single click and about 30 s. It is now the team's default methodology, and I wrote the tutorials to teach it to other members.</p>
-      </div>
-      <div class="card highlight" data-reveal style="--d:.06s">
-        <span class="num">04 · VALIDATION</span>
-        <h3>CFD in STAR-CCM+</h3>
-        <p>Preliminary 3D simulations to assess boundary-layer separation, optimise blade incidence angles and verify the predicted pressure ratios.</p>
+      <div class="card" data-reveal style="--d:.08s">
+        <h3 style="margin-bottom:14px">The engine at a glance</h3>
+        <ul class="feature-list">
+          <li>Single spool, centrifugal compressor and single-stage axial turbine.</li>
+          <li>Annular combustion chamber in Hastelloy X with vaporiser tubes.</li>
+          <li>Thirty turbine guide vanes, turbine wheel in Inconel 718.</li>
+          <li>Rotor on two hybrid ceramic ball bearings, lubricated by oil mixed into the fuel.</li>
+          <li>Fuel of Jet A-1 with 30 % d-limonene by mass.</li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
-<section id="model" class="section">
+<!-- ================= MY WORK ================= -->
+<section id="work" class="section alt">
   <div class="wrap">
     <div class="section-head" data-reveal>
-      <span class="eyebrow">Interactive</span>
-      <h2>The impeller in 3D</h2>
-      <p>Revision 6, generated from the MATLAB performance calculations. Drag to rotate, scroll or pinch to zoom.</p>
+      <span class="eyebrow">My contribution</span>
+      <h2>What I build</h2>
+      <p>The compressor stage of the engine, and the toolchain that turns a set of thermodynamic targets into geometry that can be machined.</p>
+    </div>
+    <div class="highlights">
+      <div class="card highlight" data-reveal>
+        <span class="num">01 · AERO DESIGN</span>
+        <h3>Impeller and diffuser</h3>
+        <p>Aerodynamic design and optimisation of the centrifugal stage, with the impeller running at 90,000 rpm for a target stage pressure ratio of 3.5. Efficiency is balanced against what can be machined and what the blades can carry structurally.</p>
+      </div>
+      <div class="card highlight" data-reveal style="--d:.06s">
+        <span class="num">02 · ANALYSIS</span>
+        <h3>MATLAB mean-line toolchain</h3>
+        <p>My own impeller design tool, built on the Casey–Robinson method, with thermodynamic and mean-line scripts that compute the 3D blade geometry, the flow paths and the stage pressure ratio.</p>
+      </div>
+      <div class="card highlight" data-reveal>
+        <span class="num">03 · AUTOMATION</span>
+        <h3>Parametric CAD pipeline</h3>
+        <p>MATLAB drives Siemens NX directly, reducing each design iteration to a single click and about 30 s. It is now the default methodology of the team, and I wrote the tutorials that teach it to other members.</p>
+      </div>
+      <div class="card highlight" data-reveal style="--d:.06s">
+        <span class="num">04 · VALIDATION</span>
+        <h3>CFD in STAR-CCM+</h3>
+        <p>Preliminary 3D simulations to assess boundary-layer separation, optimise the blade incidence angles and verify the predicted pressure ratios against the mean-line results.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= THE ENGINE ================= -->
+<section id="engine" class="section">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">The engine</span>
+      <h2>How Botafogo works</h2>
+      <p>Air enters at the front, gains its pressure in the compressor stage, burns in an annular chamber and leaves through the turbine and the nozzle. The compressor stage, highlighted below, is the part I design.</p>
+    </div>
+
+    <div class="pipeline" data-reveal>
+      <div class="stage"><i class="fas fa-fan"></i><h3>Impeller</h3><p>A centrifugal impeller in aluminium 2618 compresses the incoming air.</p></div>
+      <div class="stage"><i class="fas fa-angles-right"></i><h3>Diffuser</h3><p>The flow is turned and slowed, converting its speed into pressure.</p></div>
+      <div class="stage"><i class="fas fa-fire"></i><h3>Combustion</h3><p>Fuel burns in an annular chamber in Hastelloy X with vaporiser tubes.</p></div>
+      <div class="stage"><i class="fas fa-wind"></i><h3>Turbine</h3><p>A single-stage axial turbine in Inconel 718 drives the compressor.</p></div>
+      <div class="stage"><i class="fas fa-jet-fighter"></i><h3>Nozzle</h3><p>The hot gas leaves through a short nozzle, giving about 160 N of thrust.</p></div>
+    </div>
+
+    <div class="media-grid" style="margin-top: 40px">
+      <figure class="figure span-2" data-reveal>
+        <a class="figure-media light ratio-contain" style="aspect-ratio:1600/847" href="images/opt/blue-section.webp" data-lightbox="blue" data-caption="Half section of Botafogo v4.7-F4. Air enters at the left, is compressed by the impeller and turned in the diffuser, burns in the annular chamber, and the hot gas drives the turbine and leaves through the nozzle at the right.">
+          <img src="images/opt/blue-section.webp" width="1600" height="847" alt="Half section of the Botafogo engine" loading="lazy" decoding="async">
+        </a>
+        <figcaption><b>Half section of the engine</b><span>Air enters at the left and leaves through the nozzle at the right. Render of the team CAD model.</span></figcaption>
+      </figure>
+      <figure class="figure span-2" data-reveal>
+        <a class="figure-media light ratio-contain" style="aspect-ratio:1600/580" href="images/opt/blue-exploded.webp" data-lightbox="blue" data-caption="Exploded view from the intake to the nozzle: intake cover, compressor casing, impeller, diffuser, outer casing with the combustion chamber and the shaft, nozzle guide vane ring, turbine wheel and nozzle.">
+          <img src="images/opt/blue-exploded.webp" width="1600" height="580" alt="Exploded view of the Botafogo engine" loading="lazy" decoding="async">
+        </a>
+        <figcaption><b>Exploded view</b><span>From the intake cover at the left to the nozzle at the right, with the compressor casing, impeller and diffuser at the front of the engine.</span></figcaption>
+      </figure>
+      <figure class="figure" data-reveal>
+        <a class="figure-media light ratio-contain" style="aspect-ratio:16/10" href="images/opt/blue-engine.webp" data-lightbox="blue" data-caption="Botafogo v4.7-F4 without the composite heat shield, showing the metal outer casing.">
+          <img src="images/opt/blue-engine.webp" width="1414" height="925" alt="Botafogo engine without the composite heat shield" loading="lazy" decoding="async">
+        </a>
+        <figcaption><b>Without the heat shield</b><span>The metal outer casing of the engine.</span></figcaption>
+      </figure>
+      <figure class="figure" data-reveal style="--d:.06s">
+        <a class="figure-media light ratio-contain" style="aspect-ratio:16/10" href="images/opt/blue-engine-shield.webp" data-lightbox="blue" data-caption="Botafogo v4.7-F4 with the composite heat shield, an outer sleeve held off the casing that closes in a cone over the nozzle.">
+          <img src="images/opt/blue-engine-shield.webp" width="1500" height="883" alt="Botafogo engine with the composite heat shield" loading="lazy" decoding="async">
+        </a>
+        <figcaption><b>With the heat shield</b><span>A composite sleeve held off the casing by an air gap, closing in a cone over the nozzle.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= COMPRESSOR ================= -->
+<section id="compressor" class="section alt">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">My work in detail</span>
+      <h2>Designing the compressor stage</h2>
+      <p>The geometry below comes out of the MATLAB tool rather than being drawn by hand. Mean-line calculations set the blade angles and the flow path, and the parametric link to Siemens NX rebuilds the solid model from them. Drag the model to rotate it.</p>
     </div>
     <div class="viewer" data-reveal>
-      <model-viewer src="models/impellerV6.gltf" poster="images/opt/impeller-render.webp" alt="Interactive 3D model of the BLUE centrifugal impeller"
+      <model-viewer src="models/impellerV6.gltf" poster="images/opt/impeller-render.webp" alt="Interactive 3D model of the Botafogo centrifugal impeller"
         camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="20deg" interaction-prompt="none"
         shadow-intensity="0.6" exposure="1.05" loading="lazy" reveal="auto"></model-viewer>
       <span class="viewer-hint mono"><i class="fas fa-hand-pointer"></i> Drag to rotate</span>
@@ -108,42 +235,115 @@
             <img src="images/opt/sketchrevpost.jpg" width="1400" height="866" alt="Impeller revision 6 in Siemens NX" loading="lazy" decoding="async">
           </picture>
         </a>
-        <figcaption><b>Impeller design in Siemens NX</b><span>Sixth revision of the impeller geometry.</span></figcaption>
+        <figcaption><b>Impeller design in Siemens NX</b><span>Sixth revision of the impeller geometry, regenerated from the MATLAB parameters.</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="callout" style="margin-top: 32px" data-reveal>
+      <i class="fas fa-lightbulb"></i>
+      <p>Before the parametric link existed, every change to a blade angle meant rebuilding the model by hand. Now the team can run through design candidates in an afternoon, which is what made the CFD campaign on blade incidence worth doing at all.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TEST BENCH ================= -->
+<section id="bench" class="section">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Test bench</span>
+      <h2>Where the engine will first run</h2>
+      <p>The first starts are the riskiest phase for a new engine, so the team designed a bench around it. The engine runs inside a containment, mounted on a carriage that measures thrust, with the fuel and the start gas on a mobile cart alongside and every signal recorded.</p>
+    </div>
+
+    <div class="media-grid">
+      <figure class="figure span-2" data-reveal>
+        <a class="figure-media ratio-16x9" href="images/opt/blue-bench.webp" data-lightbox="blue" data-caption="Test bench for Botafogo v4.7-F4. At the left, the fuel and start-gas cart, and at the right the data acquisition box.">
+          <img src="images/opt/blue-bench.webp" width="1600" height="900" alt="Test bench for the Botafogo engine" loading="lazy" decoding="async">
+        </a>
+        <figcaption><b>The complete bench</b><span>Containment tube with the engine inside, fuel and start-gas cart at the left and the data acquisition box at the right. Render of the team CAD model.</span></figcaption>
+      </figure>
+      <figure class="figure" data-reveal>
+        <a class="figure-media ratio-4x3" href="images/opt/blue-bench-detail.webp" data-lightbox="blue" data-caption="Instrumentation on the containment: thermocouple sockets, pressure transducers and the cable glands where the lines enter.">
+          <img src="images/opt/blue-bench-detail.webp" width="1400" height="875" alt="Instrumentation on the test bench containment" loading="lazy" decoding="async">
+        </a>
+        <figcaption><b>Instrumentation</b><span>Thermocouple sockets and pressure transducers on the panel above the containment.</span></figcaption>
+      </figure>
+      <div class="card" data-reveal style="--d:.06s">
+        <h3 style="margin-bottom:14px">What the bench includes</h3>
+        <ul class="feature-list">
+          <li>Thrust measured by a load cell, with the engine on a carriage on linear guides.</li>
+          <li>A containment tube centred by rings, which retains fragments if a rotating part fails.</li>
+          <li>A mobile cart with the tank, pump, solenoid valves and start gas, connected through quick disconnects.</li>
+          <li>Thermocouples, pressure transducers, an accelerometer, a speed sensor and a data acquisition system.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FUEL ================= -->
+<section id="fuel" class="section alt">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Fuel</span>
+      <h2>Burning orange peel with the kerosene</h2>
+    </div>
+    <div class="about">
+      <div class="prose" data-reveal>
+        <p>Botafogo burns Jet A-1 blended with 30 % d-limonene by mass, the oil of orange peel and a residue of the juice industry. The two liquids carry almost the same energy per kilogram, about 42.5 and 42.8 MJ/kg, so they can be blended without changing anything in the engine.</p>
+        <p>Counted at the engine exit, the blend emits about 30 % less fossil CO₂ per kilogram burned than Jet A-1 alone, because the carbon in the limonene came out of the air rather than out of the ground. The life-cycle balance depends on where the limonene comes from and how it is processed.</p>
+      </div>
+      <figure class="figure" data-reveal style="--d:.08s">
+        <div class="figure-media light ratio-contain" style="aspect-ratio:900/492">
+          <img src="images/opt/blue-limonene.webp" width="900" height="492" alt="Orange and d-limonene" loading="lazy" decoding="async">
+        </div>
+        <figcaption><b>d-Limonene</b><span>Extracted from citrus-peel residue. Photograph in the public domain, via Wikimedia Commons.</span></figcaption>
       </figure>
     </div>
   </div>
 </section>
 
-<section id="test" class="section">
-  <div class="wrap split">
-    <figure class="figure" data-reveal>
-      <div class="figure-media">
-        <video controls preload="none" playsinline poster="images/opt/blue-video-poster.jpg" width="478" height="850">
-          <source src="files/blue-turbojet-test.mp4" type="video/mp4">
-        </video>
-      </div>
-    </figure>
-    <div data-reveal style="--d:.08s">
-      <span class="eyebrow">Engine test</span>
-      <h2 style="margin:14px 0 16px">Light-off on the test stand</h2>
-      <p class="lead">Assembly and ignition testing of the micro-turbojet during the project, from the start-up air supply to sustained combustion at the exhaust.</p>
+<!-- ================= PROGRESS ================= -->
+<section id="progress" class="section">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Development plan</span>
+      <h2>Where the engine stands</h2>
+    </div>
+    <div class="phases" data-reveal>
+      <div class="phase"><span class="mono">Step 01</span><div><h3>Manufacture</h3><p>Manufacture of the parts and the test bench, with inspection of the parts against the drawings.</p></div><span class="pill active">In progress</span></div>
+      <div class="phase"><span class="mono">Step 02</span><div><h3>Rotor assembly and checks</h3><p>Dynamic balancing, overspeed check of the rotating parts, cold motoring and fuel-system test.</p></div><span class="pill">Next</span></div>
+      <div class="phase"><span class="mono">Step 03</span><div><h3>Bench testing</h3><p>Start-up, idle and a stepwise increase to design speed on the instrumented test bench.</p></div><span class="pill">Planned</span></div>
+      <div class="phase"><span class="mono">Step 04</span><div><h3>Flight</h3><p>Installation in a small jet UAV and flight testing.</p></div><span class="pill">Planned</span></div>
     </div>
   </div>
 </section>
 
-<section id="docs" class="section">
+<!-- ================= DOCUMENTS ================= -->
+<section id="documents" class="section alt">
   <div class="wrap">
     <div class="section-head" data-reveal>
       <span class="eyebrow">Documents</span>
-      <h2>CAD automation guide</h2>
+      <h2>Read more</h2>
     </div>
     <div class="docs">
       <div class="card doc" data-reveal>
         <div class="doc-icon blue"><i class="fas fa-file-pdf"></i></div>
-        <div><h3>CAD automation process</h3><p>The guide I wrote for new and existing team members on the MATLAB → NX workflow.</p></div>
+        <div><h3>Botafogo presentation</h3><p>The engine, the test bench and the fuel, in the team's public document for industry partners. November 2026 · 8 pages.</p></div>
+        <div class="doc-actions"><a href="files/Botafogo_Presentation.pdf" class="btn btn-sm" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Open</a></div>
+        <details data-pdf="files/Botafogo_Presentation.pdf#view=FitH" data-title="Botafogo presentation"><summary><i class="fas fa-chevron-right"></i> Preview here</summary></details>
+      </div>
+      <div class="card doc" data-reveal>
+        <div class="doc-icon blue"><i class="fas fa-file-pdf"></i></div>
+        <div><h3>CAD automation process</h3><p>The guide I wrote for new and existing team members on the MATLAB to NX workflow.</p></div>
         <div class="doc-actions"><a href="files/BLUE_CAD.pdf" class="btn btn-sm" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Open</a></div>
         <details data-pdf="files/BLUE_CAD.pdf#view=FitH" data-title="CAD automation process"><summary><i class="fas fa-chevron-right"></i> Preview here</summary></details>
       </div>
+    </div>
+
+    <div class="callout" style="margin-top: 32px" data-reveal>
+      <i class="fas fa-users"></i>
+      <p>Botafogo is the work of a 15-member student team. The renders on this page are of the team CAD model, and my own contribution is the compressor stage and the design tooling described above.</p>
     </div>
   </div>
 </section>
