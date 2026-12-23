@@ -27,8 +27,8 @@
     <a class="brand" href="#top"><span class="brand-mark">EC</span><span>Emanuel Camacho</span></a>
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
     <nav class="nav-links" id="nav-links">
-      <a href="#research">Research</a>
       <a href="#experience">Experience</a>
+      <a href="#research">Research</a>
       <a href="#education">Education</a>
       <a href="#skills">Skills</a>
       <a href="#about">About</a>
@@ -51,7 +51,7 @@
         I completed a defence-funded MSc thesis at Instituto Superior Técnico, graded 19/20, and I design compressors for a student turbojet.
       </p>
       <div class="hero-actions" data-reveal style="--d:.15s">
-        <a href="#research" class="btn btn-primary">See my work <i class="fas fa-arrow-down"></i></a>
+        <a href="#experience" class="btn btn-primary">See my work <i class="fas fa-arrow-down"></i></a>
         <a href="files/EmanuelCamacho.pdf" class="btn" target="_blank" rel="noopener"><i class="fas fa-download"></i> Download CV</a>
       </div>
       <div class="core-skills" data-reveal style="--d:.2s">
@@ -74,70 +74,11 @@
   </div>
 </section>
 
-<!-- ================= THESIS ================= -->
-<section id="research" class="section alt">
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience" class="section alt">
   <div class="wrap">
     <div class="section-title" data-reveal>
       <span class="idx">01</span>
-      <h2>Research</h2>
-      <p>My MSc thesis, graded 19/20, carried out with the Portuguese Air Force and the Institute for Systems and Robotics.</p>
-    </div>
-
-    <a href="thesis.html" class="card card-hover feature" data-reveal>
-      <div class="feature-body">
-        <div class="feature-meta">
-          <span><i class="fas fa-building-columns"></i> IST · Portuguese Air Force · ISR</span>
-          <span><i class="fas fa-calendar"></i> Sep 2025 – Nov 2026</span>
-          <span><i class="fas fa-award"></i> Grade 19/20</span>
-        </div>
-        <span class="feature-label">MSc thesis</span>
-        <h3>Low-power laser neutralization of UAV optical sensors</h3>
-        <p>A lower-power alternative to laser air defence, neutralising the optical sensors of a UAV with a precisely aimed laser. This shifts the main technical challenge to tracking and pointing precision.</p>
-        <ul class="feature-list">
-          <li>Integral sliding mode controller for a two-axis gimbal, tuned by a genetic algorithm</li>
-          <li>Complete system simulated in Simulink before hardware implementation</li>
-          <li>Prototype built from hobby-grade components and 3D-printed parts, tested on recorded and live targets</li>
-        </ul>
-        <span class="link-arrow">Explore the thesis <i class="fas fa-arrow-right"></i></span>
-      </div>
-      <div class="feature-visual" aria-hidden="true">
-        <svg class="lockon" viewBox="0 0 400 340" preserveAspectRatio="xMidYMid slice">
-          <g class="grid">
-            <line x1="0" y1="85" x2="400" y2="85"/><line x1="0" y1="170" x2="400" y2="170"/><line x1="0" y1="255" x2="400" y2="255"/>
-            <line x1="100" y1="0" x2="100" y2="340"/><line x1="200" y1="0" x2="200" y2="340"/><line x1="300" y1="0" x2="300" y2="340"/>
-          </g>
-          <!-- gimbal -->
-          <g fill="#131c30" stroke="rgba(232,235,241,.5)" stroke-width="1.2">
-            <rect x="40" y="292" width="84" height="12" rx="3"/>
-            <rect x="74" y="270" width="16" height="22"/>
-            <path d="M58 270 h48 v-26 a24 24 0 0 1 -48 0 z"/>
-            <rect x="70" y="236" width="24" height="16" rx="3" transform="rotate(-35 82 244)"/>
-          </g>
-          <!-- beam -->
-          <line class="beam" x1="92" y1="236" x2="282" y2="106"/>
-          <!-- target -->
-          <circle class="ring" cx="286" cy="104" r="18"/>
-          <circle class="ring r2" cx="286" cy="104" r="18"/>
-          <g fill="none" stroke="rgba(232,235,241,.85)" stroke-width="1.4">
-            <path d="M272 98 l28 12 M300 98 l-28 12"/>
-            <circle cx="270" cy="96" r="6"/><circle cx="302" cy="96" r="6"/>
-            <circle cx="270" cy="112" r="6"/><circle cx="302" cy="112" r="6"/>
-          </g>
-          <path class="reticle" d="M254 78 h-8 v8 M318 78 h8 v8 M254 130 h-8 v-8 M318 130 h8 v-8"/>
-          <text x="246" y="66">TGT-01 · TRACK LOCK</text>
-          <text x="246" y="150">AZ 32.4°  EL 18.7°</text>
-          <text x="40" y="324">2-AXIS GIMBAL · ISMC</text>
-        </svg>
-      </div>
-    </a>
-  </div>
-</section>
-
-<!-- ================= EXPERIENCE ================= -->
-<section id="experience" class="section">
-  <div class="wrap">
-    <div class="section-title" data-reveal>
-      <span class="idx">02</span>
       <h2>Experience</h2>
       <p>A student jet engine at Instituto Superior Técnico, and an internship with the Portuguese civil aviation authority.</p>
     </div>
@@ -192,6 +133,65 @@
         </div>
       </article>
     </div>
+  </div>
+</section>
+
+<!-- ================= THESIS ================= -->
+<section id="research" class="section">
+  <div class="wrap">
+    <div class="section-title" data-reveal>
+      <span class="idx">02</span>
+      <h2>Research</h2>
+      <p>My MSc thesis, graded 19/20, carried out with the Portuguese Air Force and the Institute for Systems and Robotics.</p>
+    </div>
+
+    <a href="thesis.html" class="card card-hover feature" data-reveal>
+      <div class="feature-body">
+        <div class="feature-meta">
+          <span><i class="fas fa-building-columns"></i> IST · Portuguese Air Force · ISR</span>
+          <span><i class="fas fa-calendar"></i> Sep 2025 – Nov 2026</span>
+          <span><i class="fas fa-award"></i> Grade 19/20</span>
+        </div>
+        <span class="feature-label">MSc thesis</span>
+        <h3>Low-power laser neutralization of UAV optical sensors</h3>
+        <p>A lower-power alternative to laser air defence, neutralising the optical sensors of a UAV with a precisely aimed laser. This shifts the main technical challenge to tracking and pointing precision.</p>
+        <ul class="feature-list">
+          <li>Integral sliding mode controller for a two-axis gimbal, tuned by a genetic algorithm</li>
+          <li>Complete system simulated in Simulink before hardware implementation</li>
+          <li>Prototype built from hobby-grade components and 3D-printed parts, tested on recorded and live targets</li>
+        </ul>
+        <span class="link-arrow">Explore the thesis <i class="fas fa-arrow-right"></i></span>
+      </div>
+      <div class="feature-visual" aria-hidden="true">
+        <svg class="lockon" viewBox="0 0 400 340" preserveAspectRatio="xMidYMid slice">
+          <g class="grid">
+            <line x1="0" y1="85" x2="400" y2="85"/><line x1="0" y1="170" x2="400" y2="170"/><line x1="0" y1="255" x2="400" y2="255"/>
+            <line x1="100" y1="0" x2="100" y2="340"/><line x1="200" y1="0" x2="200" y2="340"/><line x1="300" y1="0" x2="300" y2="340"/>
+          </g>
+          <!-- gimbal -->
+          <g fill="#131c30" stroke="rgba(232,235,241,.5)" stroke-width="1.2">
+            <rect x="40" y="292" width="84" height="12" rx="3"/>
+            <rect x="74" y="270" width="16" height="22"/>
+            <path d="M58 270 h48 v-26 a24 24 0 0 1 -48 0 z"/>
+            <rect x="70" y="236" width="24" height="16" rx="3" transform="rotate(-35 82 244)"/>
+          </g>
+          <!-- beam -->
+          <line class="beam" x1="92" y1="236" x2="282" y2="106"/>
+          <!-- target -->
+          <circle class="ring" cx="286" cy="104" r="18"/>
+          <circle class="ring r2" cx="286" cy="104" r="18"/>
+          <g fill="none" stroke="rgba(232,235,241,.85)" stroke-width="1.4">
+            <path d="M272 98 l28 12 M300 98 l-28 12"/>
+            <circle cx="270" cy="96" r="6"/><circle cx="302" cy="96" r="6"/>
+            <circle cx="270" cy="112" r="6"/><circle cx="302" cy="112" r="6"/>
+          </g>
+          <path class="reticle" d="M254 78 h-8 v8 M318 78 h8 v8 M254 130 h-8 v-8 M318 130 h8 v-8"/>
+          <text x="246" y="66">TGT-01 · TRACK LOCK</text>
+          <text x="246" y="150">AZ 32.4°  EL 18.7°</text>
+          <text x="40" y="324">2-AXIS GIMBAL · ISMC</text>
+        </svg>
+      </div>
+    </a>
   </div>
 </section>
 
